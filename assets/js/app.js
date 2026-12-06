@@ -82,7 +82,7 @@
     }, 900);
   });
 
- 
+
   $(".tw-offcanvas-2-close-btn").on("click", function () {
     setTimeout(() => {
       $(".tw-text-hover-effect-word").removeClass("animated-text");
@@ -92,7 +92,7 @@
     $(".body-overlay").removeClass("opened");
   });
 
- 
+
   $(".tw-menu-bar").on("click", function () {
     $(".twoffcanvas").addClass("opened");
     $(".body-overlay").addClass("apply");
@@ -106,11 +106,11 @@
     $(".body-overlay").removeClass("apply");
   });
 
- 
+
   AOS.init({
-    once: false, 
-    offset: 0, 
-    anchorPlacement: "top-bottom", 
+    once: false,
+    offset: 0,
+    anchorPlacement: "top-bottom",
   });
 
   function back_to_top() {
