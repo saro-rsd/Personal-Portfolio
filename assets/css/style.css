@@ -3553,74 +3553,112 @@ input:focus-visible {
 
 
 .my-120 {
-  margin-block-start: 60px;
-  margin-block-end: 60px;
+    margin-block-start: 60px;
+    margin-block-end: 60px;
 }
+
 @media (min-width: 576px) {
-  .my-120 {
-    margin-block-start: 80px;
-    margin-block-end: 80px;
-  }
+    .my-120 {
+        margin-block-start: 80px;
+        margin-block-end: 80px;
+    }
 }
+
 @media (min-width: 992px) {
-  .my-120 {
-    margin-block-start: 120px;
-    margin-block-end: 120px;
-  }
+    .my-120 {
+        margin-block-start: 120px;
+        margin-block-end: 120px;
+    }
 }
 
 .mt-120 {
-  margin-block-start: 60px;
+    margin-block-start: 60px;
 }
+
 @media (min-width: 576px) {
-  .mt-120 {
-    margin-block-start: 80px;
-  }
+    .mt-120 {
+        margin-block-start: 80px;
+    }
 }
+
 @media (min-width: 992px) {
-  .mt-120 {
-    margin-block-start: 120px;
-  }
+    .mt-120 {
+        margin-block-start: 120px;
+    }
 }
 
 .mb-120 {
-  margin-block-end: 60px;
+    margin-block-end: 60px;
 }
+
 @media (min-width: 576px) {
-  .mb-120 {
-    margin-block-end: 80px;
-  }
+    .mb-120 {
+        margin-block-end: 80px;
+    }
 }
+
 @media (min-width: 992px) {
-  .mb-120 {
-    margin-block-end: 120px;
-  }
+    .mb-120 {
+        margin-block-end: 120px;
+    }
 }
 
 .mt-60 {
-  margin-block-start: 30px;
+    margin-block-start: 30px;
 }
+
 @media (min-width: 576px) {
-  .mt-60 {
-    margin-block-start: 40px;
-  }
+    .mt-60 {
+        margin-block-start: 40px;
+    }
 }
+
 @media (min-width: 992px) {
-  .mt-60 {
-    margin-block-start: 60px;
-  }
+    .mt-60 {
+        margin-block-start: 60px;
+    }
 }
 
 .mb-60 {
-  margin-block-end: 30px;
+    margin-block-end: 30px;
 }
+
 @media (min-width: 576px) {
-  .mb-60 {
-    margin-block-end: 40px;
-  }
+    .mb-60 {
+        margin-block-end: 40px;
+    }
 }
+
 @media (min-width: 992px) {
-  .mb-60 {
-    margin-block-end: 60px;
-  }
+    .mb-60 {
+        margin-block-end: 60px;
+    }
+}
+
+.tw-max-h-screen {
+    max-height: 100vh;
+}
+
+.tw-max-h-80-px {
+    max-height: 80px;
+}
+
+.max-w-56-px {
+    max-width: 56px;
+}
+
+.max-w-80-px {
+    max-width: 80px;
+}
+
+.max-w-200-px {
+    max-width: 200px;
+}
+
+.max-w-1140-px {
+    max-width: 1140px;
+}
+
+.max-w-1290-px {
+    max-width: 1290px;
 }
