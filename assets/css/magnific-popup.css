@@ -108,9 +108,11 @@
   right: 8px;
   z-index: 1044;
 }
+
 .mfp-preloader a {
   color: #ccc;
 }
+
 .mfp-preloader a:hover {
   color: #fff;
 }
@@ -137,6 +139,7 @@ button.mfp-arrow {
   box-shadow: none;
   touch-action: manipulation;
 }
+
 button::-moz-focus-inner {
   padding: 0;
   border: 0;
@@ -158,10 +161,12 @@ button::-moz-focus-inner {
   font-size: 28px;
   font-family: Arial, Baskerville, monospace;
 }
+
 .mfp-close:hover,
 .mfp-close:focus {
   opacity: 1;
 }
+
 .mfp-close:active {
   top: 1px;
 }
@@ -200,13 +205,16 @@ button::-moz-focus-inner {
   height: 110px;
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 }
+
 .mfp-arrow:active {
   margin-top: -54px;
 }
+
 .mfp-arrow:hover,
 .mfp-arrow:focus {
   opacity: 1;
 }
+
 .mfp-arrow:before,
 .mfp-arrow:after {
   content: "";
@@ -220,11 +228,13 @@ button::-moz-focus-inner {
   margin-left: 35px;
   border: medium inset transparent;
 }
+
 .mfp-arrow:after {
   border-top-width: 13px;
   border-bottom-width: 13px;
   top: 8px;
 }
+
 .mfp-arrow:before {
   border-top-width: 21px;
   border-bottom-width: 21px;
@@ -234,10 +244,12 @@ button::-moz-focus-inner {
 .mfp-arrow-left {
   left: 0;
 }
+
 .mfp-arrow-left:after {
   border-right: 17px solid #fff;
   margin-left: 31px;
 }
+
 .mfp-arrow-left:before {
   margin-left: 25px;
   border-right: 27px solid #3f3f3f;
@@ -246,10 +258,12 @@ button::-moz-focus-inner {
 .mfp-arrow-right {
   right: 0;
 }
+
 .mfp-arrow-right:after {
   border-left: 17px solid #fff;
   margin-left: 39px;
 }
+
 .mfp-arrow-right:before {
   border-left: 27px solid #3f3f3f;
 }
@@ -258,11 +272,13 @@ button::-moz-focus-inner {
   padding-top: 40px;
   padding-bottom: 40px;
 }
+
 .mfp-iframe-holder .mfp-content {
   line-height: 0;
   width: 100%;
   max-width: 900px;
 }
+
 .mfp-iframe-holder .mfp-close {
   top: -40px;
 }
@@ -273,6 +289,7 @@ button::-moz-focus-inner {
   overflow: hidden;
   padding-top: 56.25%;
 }
+
 .mfp-iframe-scaler iframe {
   position: absolute;
   display: block;
@@ -298,6 +315,7 @@ img.mfp-img {
 .mfp-figure {
   line-height: 0;
 }
+
 .mfp-figure:after {
   content: "";
   position: absolute;
@@ -312,12 +330,14 @@ img.mfp-img {
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
   background: #444;
 }
+
 .mfp-figure small {
   color: #bdbdbd;
   display: block;
   font-size: 12px;
   line-height: 14px;
 }
+
 .mfp-figure figure {
   margin: 0;
 }
@@ -348,22 +368,26 @@ img.mfp-img {
 }
 
 @media screen and (max-width: 800px) and (orientation: landscape),
-  screen and (max-height: 300px) {
+screen and (max-height: 300px) {
   .mfp-img-mobile .mfp-image-holder {
     padding-left: 0;
     padding-right: 0;
   }
+
   .mfp-img-mobile img.mfp-img {
     padding: 0;
   }
+
   .mfp-img-mobile .mfp-figure:after {
     top: 0;
     bottom: 0;
   }
+
   .mfp-img-mobile .mfp-figure small {
     display: inline;
     margin-left: 5px;
   }
+
   .mfp-img-mobile .mfp-bottom-bar {
     background: rgba(0, 0, 0, 0.6);
     bottom: 0;
@@ -373,13 +397,16 @@ img.mfp-img {
     position: fixed;
     box-sizing: border-box;
   }
+
   .mfp-img-mobile .mfp-bottom-bar:empty {
     padding: 0;
   }
+
   .mfp-img-mobile .mfp-counter {
     right: 5px;
     top: 3px;
   }
+
   .mfp-img-mobile .mfp-close {
     top: 0;
     right: 0;
@@ -392,6 +419,7 @@ img.mfp-img {
     padding: 0;
   }
 }
+
 @media all and (max-width: 900px) {
   .mfp-arrow {
     -webkit-transform: scale(0.75);
@@ -413,18 +441,22 @@ img.mfp-img {
     padding-right: 6px;
   }
 }
+
 .mfp-fade.mfp-bg {
   opacity: 0;
   -webkit-transition: all 0.25s ease-out;
   -moz-transition: all 0.25s ease-out;
   transition: all 0.25s ease-out;
 }
+
 .mfp-fade.mfp-bg.mfp-ready {
   opacity: 0.8;
 }
+
 .mfp-fade.mfp-bg.mfp-removing {
   opacity: 0;
 }
+
 .mfp-fade.mfp-wrap .mfp-content {
   opacity: 0;
   -webkit-transition: all 0.15s ease-out;
@@ -432,9 +464,11 @@ img.mfp-img {
   transition: all 0.15s ease-out;
   animation: 0.2s scaleAnimation linear;
 }
+
 .mfp-fade.mfp-wrap.mfp-ready .mfp-content {
   opacity: 1;
 }
+
 .mfp-fade.mfp-wrap.mfp-removing .mfp-content {
   opacity: 0;
 }
@@ -444,6 +478,7 @@ img.mfp-img {
     opacity: 0;
     scale: 0.6;
   }
+
   100% {
     opacity: 1;
     scale: 1;
