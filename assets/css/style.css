@@ -382,3 +382,120 @@ input::-webkit-inner-spin-button {
 input[type="number"] {
   -moz-appearance: textfield;
 }
+
+.common-check {
+  display: flex;
+  align-items: center;
+  margin-block-end: 16px;
+}
+.common-check:last-child {
+  margin-block-end: 0;
+}
+.common-check a {
+  display: inline;
+}
+.common-check.common-radio .form-check-input {
+  border-radius: 50%;
+}
+.common-check.common-radio .form-check-input:checked {
+  background-color: transparent !important;
+}
+.common-check.common-radio .form-check-input:checked::after {
+  visibility: visible;
+  opacity: 1;
+  -webkit-transform: translate(-50%, -50%) scale(1);
+  transform: translate(-50%, -50%) scale(1);
+}
+.common-check.common-radio .form-check-input:checked::before {
+  display: none;
+}
+.common-check .form-check-input {
+  transition: 0.2s linear;
+  box-shadow: none;
+  background-color: transparent;
+  box-shadow: none !important;
+  border: 0;
+  position: relative;
+  border-radius: 3px;
+  width: 18px;
+  height: 18px;
+  border: 1px solid hsl(var(--black) / 0.4);
+  cursor: pointer;
+  transition: 0.2s linear;
+  margin-block-start: 0;
+}
+.common-check .form-check-input::before {
+  position: absolute;
+  content: "\e182";
+  font-family: "Phosphor";
+  font-weight: 900;
+  color: hsl(var(--white));
+  font-size: 12px;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  transform: translate(-50%, -50%);
+  transition: 0.2s linear;
+  visibility: hidden;
+  opacity: 0;
+}
+.common-check .form-check-input::after {
+  position: absolute;
+  content: "";
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  -webkit-transform: translate(-50%, -50%) scale(0.2);
+  transform: translate(-50%, -50%) scale(0.2);
+  width: 10px;
+  height: 10px;
+  background-color: var(--main-600);
+  border-radius: 50%;
+  transition: 0.2s linear;
+  z-index: 1;
+  visibility: hidden;
+  opacity: 0;
+}
+.common-check .form-check-input:checked {
+  background-color: hsl(var(--main)) !important;
+  border-color: hsl(var(--main)) !important;
+  box-shadow: none;
+}
+.common-check .form-check-input:checked[type="checkbox"] {
+  background-image: none;
+}
+.common-check .form-check-input:checked::before {
+  visibility: visible;
+  opacity: 1;
+}
+
+.form-switch {
+  padding-inline-start: 0;
+}
+.form-switch .form-check-input {
+  box-shadow: none !important;
+  margin: 0;
+  position: relative;
+  background-color: var(--gray-100);
+  border: 0;
+  background-image: none !important;
+  width: 30px;
+  height: 18px;
+}
+.form-switch .form-check-input:checked {
+  background-color: var(--primary-600);
+}
+.form-switch .form-check-input:checked::before {
+  inset-inline-start: calc(100% - 15px);
+  transition: 0.2s linear;
+}
+.form-switch .form-check-input::before {
+  position: absolute;
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  inset-inline-start: 3px;
+  transition: 0.2s linear;
+}
