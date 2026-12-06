@@ -221,36 +221,134 @@
 }
 
 .tw-btn-circle {
-  background: transparent;
+    background: transparent;
 }
+
 .tw-btn-circle .tw-btn-circle-icon {
-  text-align: center;
-  transition: 0.4s;
+    text-align: center;
+    transition: 0.4s;
 }
+
 .tw-btn-circle .tw-hover-btn-wrapper {
-  display: inline-block;
+    display: inline-block;
 }
+
 .tw-btn-circle .tw-btn-circle-dot {
-  position: absolute;
-  left: 42px;
-  bottom: -15px;
-  width: 20px;
-  height: 20px;
-  transition: all 0.6s;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-  z-index: -1;
+    position: absolute;
+    left: 42px;
+    bottom: -15px;
+    width: 20px;
+    height: 20px;
+    transition: all 0.6s;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
 }
+
 .tw-btn-circle:hover .tw-btn-circle-dot {
-  width: 420px;
-  height: 420px;
+    width: 420px;
+    height: 420px;
 }
+
 .tw-btn-circle:hover .tw-btn-circle-icon {
-  color: hsl(var(--white)) !important;
+    color: hsl(var(--white)) !important;
 }
+
 .tw-btn-circle:hover span {
-  color: hsl(var(--white)) !important;
+    color: hsl(var(--white)) !important;
 }
+
 .tw-btn-circle-icon img {
-  transition: 0.4s;
+    transition: 0.4s;
 }
+
+.tw-primary-btn {
+    padding: 7.5px 7.5px 7.5px 7.5px;
+}
+
+.tw-primary-btn .btn_inner {
+    padding: 18px 65px 18px 22px;
+}
+
+.tw-primary-btn .btn_inner::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    right: 0;
+    width: 56px;
+    height: 100%;
+    background-color: var(--main-two-600);
+    border-radius: 0.5rem;
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.tw-primary-btn .btn_inner .btn_icon {
+    min-width: 56px;
+    transform: rotate(-45deg);
+}
+
+.tw-primary-btn .btn_inner .btn_icon>span i:first-child,
+.tw-primary-btn .btn_inner .btn_icon>span i:last-child {
+    transition: all 0.4s ease-in-out 0s;
+}
+
+.tw-primary-btn .btn_inner .btn_icon>span i:last-child {
+    position: absolute;
+    transform: translatex(-150%);
+}
+
+.tw-primary-btn .btn_inner .btn_text {
+    text-shadow: 0 23px 0 currentColor;
+}
+
+.tw-primary-btn .btn_inner .btn_text>span {
+    backface-visibility: hidden;
+    transform: translateY(0);
+}
+
+.tw-primary-btn:hover .btn_inner::before {
+    width: 100%;
+    clip-path: polygon(0 0, 100% 0%, 100% 100%, 0% 100%);
+}
+
+.tw-primary-btn:hover .btn_inner .btn_icon i:first-child {
+    transform: translateX(150%);
+}
+
+.tw-primary-btn:hover .btn_inner .btn_icon i:last-child {
+    transform: translateX(0);
+}
+
+.tw-primary-btn:hover .btn_inner .btn_text {
+    color: hsl(var(--white)) !important;
+}
+
+.tw-primary-btn:hover .btn_inner .btn_text>span {
+    transform: translateY(-24px);
+}
+
+.common-file[type="file"] {
+    line-height: 50px;
+    padding: 0;
+    position: relative;
+}
+
+.common-file[type="file"]::file-selector-button {
+    border: 1px solid hsl(var(--black) / 0.08);
+    padding: 4px 6px;
+    border-radius: 0.2em;
+    background-color: hsl(var(--main)) !important;
+    transition: 0.2s linear;
+    line-height: 25px;
+    position: relative;
+    margin-inline-start: 15px;
+    color: hsl(var(--body-color)) !important;
+}
+
+.common-file[type="file"]::file-selector-button:hover {
+    background-color: var(--main-600);
+    border: 1px solid var(--main-600);
+    color: hsl(var(--black));
+}
+
