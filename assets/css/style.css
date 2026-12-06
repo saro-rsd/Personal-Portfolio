@@ -499,3 +499,32 @@ input[type="number"] {
   inset-inline-start: 3px;
   transition: 0.2s linear;
 }
+.common-tab .nav-item .nav-link.active {
+  color: hsl(var(--white)) !important;
+  border-color: hsl(var(--main)) !important;
+}
+.common-tab .nav-item .nav-link:hover {
+  color: var(--main-600);
+}
+.table > :not(caption) > * > * {
+  border-bottom: 0;
+}
+.table tr th:first-child {
+  padding-inline-start: 0;
+}
+.table tr th:last-child {
+  padding-inline-end: 0;
+}
+.table tr th,
+.table tr td {
+  vertical-align: middle;
+}
+.table tr th:first-child,
+.table tr td:first-child {
+  text-align: left;
+}
+.table tr th:last-child,
+.table tr td:last-child {
+  text-align: right;
+  padding-inline-end: 0;
+}
