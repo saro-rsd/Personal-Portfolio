@@ -220,3 +220,37 @@
     height: 520px;
 }
 
+.tw-btn-circle {
+  background: transparent;
+}
+.tw-btn-circle .tw-btn-circle-icon {
+  text-align: center;
+  transition: 0.4s;
+}
+.tw-btn-circle .tw-hover-btn-wrapper {
+  display: inline-block;
+}
+.tw-btn-circle .tw-btn-circle-dot {
+  position: absolute;
+  left: 42px;
+  bottom: -15px;
+  width: 20px;
+  height: 20px;
+  transition: all 0.6s;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+.tw-btn-circle:hover .tw-btn-circle-dot {
+  width: 420px;
+  height: 420px;
+}
+.tw-btn-circle:hover .tw-btn-circle-icon {
+  color: hsl(var(--white)) !important;
+}
+.tw-btn-circle:hover span {
+  color: hsl(var(--white)) !important;
+}
+.tw-btn-circle-icon img {
+  transition: 0.4s;
+}
