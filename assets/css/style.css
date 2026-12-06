@@ -4892,3 +4892,106 @@ input:focus-visible {
 .tw-rounded-4xl {
   border-radius: 2rem; 
 }
+.tw-hover-rotate-360:hover {
+  transform: rotate(260deg);
+}
+
+.tw-scale-04 {
+  transform: scale(0.4);
+}
+.tw-scale-08 {
+  transform: scale(0.8);
+}
+
+.hover-scale-09:hover {
+  transform: scale(0.9);
+}
+.hover-scale-094:hover {
+  transform: scale(0.94);
+}
+.hover-scale-098:hover {
+  transform: scale(0.98);
+}
+.hover-scale-102:hover {
+  transform: scale(1.02);
+}
+.hover-scale-104:hover {
+  transform: scale(1.04);
+}
+.hover-scale-106:hover {
+  transform: scale(1.06);
+}
+.hover-scale-108:hover {
+  transform: scale(1.08);
+}
+.hover-scale-2:hover {
+  transform: scale(1.2);
+}
+.hover-scale-20:hover {
+  transform: scale(2);
+}
+.hover-scale-30:hover {
+  transform: scale(3);
+}
+.active-scale-09:active {
+  transform: scale(0.9);
+}
+.active-scale-094:active {
+  transform: scale(0.94);
+}
+.active-scale-098:active {
+  transform: scale(0.98);
+}
+.active-scale-102:active {
+  transform: scale(1.02);
+}
+
+.scroll-hide {
+  position: absolute;
+  overflow-y: hidden;
+  padding-inline-end: 17px;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: 100%;
+}
+@media screen and (max-width: 991px) {
+  .scroll-hide {
+    padding-inline-end: 0;
+  }
+}
+.scroll-hide-sm {
+  position: absolute;
+  overflow-y: hidden;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: calc(100% - 0px);
+}
+
+.scroll-sm::-webkit-scrollbar {
+  width: 6px;
+}
+.scroll-sm::-webkit-scrollbar-track {
+  background: hsl(var(--white));
+}
+.scroll-sm::-webkit-scrollbar-thumb {
+  background: #e4e4e4;
+  background: hsl(var(--white));
+  border-radius: 50px;
+}
+@media (max-width: 992px) {
+  .scroll-sm::-webkit-scrollbar-thumb {
+    background: #e4e4e4;
+  }
+}
+.scroll-sm::-webkit-scrollbar-thumb:hover {
+  background: #c1c1c1 !important;
+}
+.scroll-sm:hover::-webkit-scrollbar-thumb {
+  background: #e4e4e4;
+}
+.scroll-sm-horizontal::-webkit-scrollbar {
+  height: 6px;
+}
+.common-shadow {
+  box-shadow: 0 6px 30px 0px rgba(0, 0, 0, 0.0392156863);
+}
